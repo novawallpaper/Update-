@@ -1,0 +1,1 @@
+The Android APK is built by the repository GitHub Actions workflow. Open the Actions tab and download the TAZVIRA-AI-debug-apk artifact when the run succeeds. This starter APK is a UI preview; the live AI backend still needs provider credentials and deployment.
